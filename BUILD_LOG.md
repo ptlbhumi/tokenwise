@@ -170,3 +170,45 @@ Production Deployment
 
 The Playground uses simulated model responses. Pricing and savings are illustrative estimates, and quality evaluations are manually recorded. No paid API integration is configured.
 
+
+
+
+
+
+
+
+
+GitHub Actions CI Verification
+
+
+
+\- Workflow: TokenWise CI
+
+\- Status: Passed
+
+\- Run number: #1
+
+\- Branch: main
+
+\- Commit: `416d3d654ce19bdfa8b80a163338e38b616c8a3b`
+
+\- Duration: 35 seconds
+
+\- Workflow run: https://github.com/ptlbhumi/tokenwise/actions/runs/50597420457
+
+\- Dependency installation: Successful
+
+\- Production build: Successful
+
+
+
+Latest Source Commit
+
+
+
+`416d3d654ce19bdfa8b80a163338e38b616c8a3b`
+
+
+
+GitHub Actions CI is now configured to run on pushes and pull requests targeting main.
+
